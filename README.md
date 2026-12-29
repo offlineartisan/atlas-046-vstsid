@@ -1,10 +1,16 @@
 # atlas-046-vstsid
 
-Commodore 64 SID synthesizer plugin
+**Clocked pulse** · Ring-modulate SID-style square waves.
+
+![Atlas 046 Clocked pulse CLAP editor with Pulse, Ring, Sync and Grit controls](docs/screenshot.png)
+
+[More in FM and chiptune](https://github.com/offlineartisan/gedk-atlas#fm-and-chiptune) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [igorski/VSTSID](https://github.com/igorski/VSTSID) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Commodore 64 SID synthesizer plugin
 
 ## Download (Linux & macOS CLAP)
 
